@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operations Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <div class="mx-auto flex min-h-screen w-full max-w-screen-2xl flex-col lg:flex-row">
+      <header class="sticky top-0 z-20 border-b border-slate-200 bg-white px-4 py-3 sm:px-6 lg:hidden">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-wide text-slate-500">Operations Center</p>
+            <h1 class="text-lg font-semibold text-slate-800">Dashboard</h1>
+          </div>
+          <button type="button" class="rounded-md border border-slate-300 px-3 py-2 text-sm font-medium text-slate-700">Menu</button>
+        </div>
+      </header>
+
+      <aside class="hidden border-r border-slate-200 bg-white lg:flex lg:w-64 lg:flex-col">
+        <div class="border-b border-slate-200 px-6 py-6">
+          <p class="text-xs uppercase tracking-wide text-slate-500">Operations Center</p>
+          <h1 class="mt-1 text-xl font-semibold text-slate-800">Dashboard</h1>
+        </div>
+        <nav aria-label="Primary" class="flex-1 px-4 py-6">
+          <ul class="space-y-2 text-sm font-medium text-slate-700">
+            <li><a href="#kpis" class="block rounded-md bg-slate-900 px-3 py-2 text-slate-100">Overview</a></li>
+            <li><a href="#drivers" class="block rounded-md px-3 py-2 hover:bg-slate-100">Drivers</a></li>
+            <li><a href="#operations" class="block rounded-md px-3 py-2 hover:bg-slate-100">Operations</a></li>
+            <li><a href="#tasks" class="block rounded-md px-3 py-2 hover:bg-slate-100">Tasks</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="flex-1 px-4 py-4 sm:px-6 sm:py-6">
+        <header class="mb-4 hidden items-center justify-between rounded-lg border border-slate-200 bg-white px-5 py-4 lg:flex">
+          <div>
+            <p class="text-sm text-slate-500">Tuesday, April 29</p>
+            <h2 class="text-xl font-semibold text-slate-800">Daily Snapshot</h2>
+          </div>
+          <nav aria-label="Secondary">
+            <ul class="flex items-center gap-3 text-sm font-medium text-slate-600">
+              <li><a href="#" class="rounded-md px-3 py-2 hover:bg-slate-100">Reports</a></li>
+              <li><a href="#" class="rounded-md px-3 py-2 hover:bg-slate-100">Alerts</a></li>
+              <li><a href="#" class="rounded-md px-3 py-2 hover:bg-slate-100">Settings</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <section id="kpis" aria-labelledby="kpi-heading" class="mb-6">
+          <div class="mb-3 flex items-center justify-between">
+            <h2 id="kpi-heading" class="text-base font-semibold text-slate-800 sm:text-lg">Key Metrics</h2>
+            <a href="#" class="text-sm font-medium text-sky-700 hover:text-sky-800">View report</a>
+          </div>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Volume</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Sales</span><span class="font-medium text-slate-900">1,284</span></li>
+                <li class="flex justify-between"><span>Sign-ups</span><span class="font-medium text-slate-900">742</span></li>
+                <li class="flex justify-between"><span>Active Users</span><span class="font-medium text-slate-900">9,640</span></li>
+                <li class="flex justify-between"><span>Impressions</span><span class="font-medium text-slate-900">1.8M</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Revenue</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Total Revenue</span><span class="font-medium text-slate-900">$328K</span></li>
+                <li class="flex justify-between"><span>Commissions</span><span class="font-medium text-slate-900">$67K</span></li>
+                <li class="flex justify-between"><span>MRR</span><span class="font-medium text-slate-900">$92K</span></li>
+                <li class="flex justify-between"><span>Avg Selling Price</span><span class="font-medium text-slate-900">$255</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Engagement</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Engagement Rate</span><span class="font-medium text-slate-900">7.9%</span></li>
+                <li class="flex justify-between"><span>Total Interactions</span><span class="font-medium text-slate-900">84K</span></li>
+                <li class="flex justify-between"><span>Conversion Rate</span><span class="font-medium text-slate-900">4.9%</span></li>
+                <li class="flex justify-between"><span>Interaction Quality</span><span class="font-medium text-emerald-600">High</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Retention</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Churn Rate</span><span class="font-medium text-rose-600">2.1%</span></li>
+                <li class="flex justify-between"><span>Persistence</span><span class="font-medium text-slate-900">87%</span></li>
+                <li class="flex justify-between"><span>Sales Completion</span><span class="font-medium text-slate-900">68%</span></li>
+                <li class="flex justify-between"><span>Subscription Completion</span><span class="font-medium text-slate-900">74%</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Performance</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Total Conversions</span><span class="font-medium text-slate-900">3,418</span></li>
+                <li class="flex justify-between"><span>CTR</span><span class="font-medium text-slate-900">3.6%</span></li>
+                <li class="flex justify-between"><span>Conversion Rate</span><span class="font-medium text-slate-900">4.9%</span></li>
+                <li class="flex justify-between"><span>Paid Efficiency</span><span class="font-medium text-emerald-600">+11%</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Satisfaction</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>NPS</span><span class="font-medium text-slate-900">52</span></li>
+                <li class="flex justify-between"><span>CSAT</span><span class="font-medium text-slate-900">4.6/5</span></li>
+                <li class="flex justify-between"><span>Repeat Purchase Rate</span><span class="font-medium text-slate-900">38%</span></li>
+                <li class="flex justify-between"><span>Referral Intent</span><span class="font-medium text-emerald-600">Strong</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Efficiency</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Cost per Outcome</span><span class="font-medium text-slate-900">$18.20</span></li>
+                <li class="flex justify-between"><span>Margin</span><span class="font-medium text-slate-900">41%</span></li>
+                <li class="flex justify-between"><span>Lead Time</span><span class="font-medium text-slate-900">2.4 days</span></li>
+                <li class="flex justify-between"><span>Fulfillment Time</span><span class="font-medium text-slate-900">19 hrs</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-semibold text-slate-800">Highlights</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Best Day Revenue</span><span class="font-medium text-slate-900">$18.3K</span></li>
+                <li class="flex justify-between"><span>Top Platform</span><span class="font-medium text-slate-900">TikTok</span></li>
+                <li class="flex justify-between"><span>Top Product</span><span class="font-medium text-slate-900">Affiliate Pro Kit</span></li>
+                <li class="flex justify-between"><span>Risk Level</span><span class="font-medium text-amber-600">Moderate</span></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="drivers" aria-labelledby="drivers-heading" class="mb-6">
+          <div class="mb-3 flex items-center justify-between">
+            <h2 id="drivers-heading" class="text-base font-semibold text-slate-800 sm:text-lg">Performance Drivers</h2>
+            <a href="#" class="text-sm font-medium text-sky-700 hover:text-sky-800">Inspect all</a>
+          </div>
+          <div class="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Conversion by Stage</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Landing to Click</span><span class="font-medium text-slate-800">34%</span></li>
+                <li class="flex justify-between"><span>Click to Lead</span><span class="font-medium text-slate-800">21%</span></li>
+                <li class="flex justify-between"><span>Lead to Demo</span><span class="font-medium text-slate-800">58%</span></li>
+                <li class="flex justify-between"><span>Demo to Sale</span><span class="font-medium text-slate-800">42%</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Platform Performance</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Instagram</span><span class="font-medium text-slate-800">Conv 4.2%</span></li>
+                <li class="flex justify-between"><span>TikTok</span><span class="font-medium text-slate-800">Conv 5.8%</span></li>
+                <li class="flex justify-between"><span>YouTube</span><span class="font-medium text-slate-800">Conv 3.6%</span></li>
+                <li class="flex justify-between"><span>LinkedIn</span><span class="font-medium text-slate-800">Conv 2.9%</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Quality</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Qualified Lead Ratio</span><span class="font-medium text-slate-800">63%</span></li>
+                <li class="flex justify-between"><span>Attendance Rate</span><span class="font-medium text-slate-800">79%</span></li>
+                <li class="flex justify-between"><span>Pass Rate</span><span class="font-medium text-slate-800">71%</span></li>
+                <li class="flex justify-between"><span>Lead Acceptance</span><span class="font-medium text-emerald-600">Stable</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Performance by Product</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Affiliate Pro Kit</span><span class="font-medium text-slate-800">$24K / 6.1%</span></li>
+                <li class="flex justify-between"><span>Creator Bootcamp</span><span class="font-medium text-slate-800">$19K / 4.8%</span></li>
+                <li class="flex justify-between"><span>Growth Masterclass</span><span class="font-medium text-slate-800">$15K / 4.4%</span></li>
+                <li class="flex justify-between"><span>Mentorship Plan</span><span class="font-medium text-slate-800">$13K / 5.2%</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Activity by Platform</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Posts Published</span><span class="font-medium text-slate-800">112</span></li>
+                <li class="flex justify-between"><span>Stories</span><span class="font-medium text-slate-800">286</span></li>
+                <li class="flex justify-between"><span>Reels</span><span class="font-medium text-slate-800">94</span></li>
+                <li class="flex justify-between"><span>Videos</span><span class="font-medium text-slate-800">58</span></li>
+              </ul>
+            </article>
+            <article class="rounded-lg border border-slate-200 bg-white p-4">
+              <h3 class="text-sm font-medium text-slate-700">Engagement by Platform</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex justify-between"><span>Likes</span><span class="font-medium text-slate-800">48K</span></li>
+                <li class="flex justify-between"><span>Comments</span><span class="font-medium text-slate-800">9.3K</span></li>
+                <li class="flex justify-between"><span>Shares</span><span class="font-medium text-slate-800">4.8K</span></li>
+                <li class="flex justify-between"><span>Saves</span><span class="font-medium text-slate-800">6.1K</span></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="operations" aria-labelledby="operations-heading" class="grid grid-cols-1 gap-4 xl:grid-cols-12">
+          <article class="xl:col-span-8 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
+            <div class="mb-3 flex items-center justify-between">
+              <h2 id="operations-heading" class="text-base font-semibold text-slate-800 sm:text-lg">Products Table</h2>
+              <a href="#" class="text-sm font-medium text-sky-700 hover:text-sky-800">Download CSV</a>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <caption class="sr-only">Products with price, commission, conversions and ROI</caption>
+                <thead class="border-b border-slate-200 text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-2 py-3 font-medium">Product</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Price</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Commissions</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Conversions</th>
+                    <th scope="col" class="px-2 py-3 font-medium">ROI</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-slate-700">
+                  <tr>
+                    <td class="px-2 py-3">Affiliate Pro Kit</td>
+                    <td class="px-2 py-3">$299</td>
+                    <td class="px-2 py-3">$24,100</td>
+                    <td class="px-2 py-3">389</td>
+                    <td class="px-2 py-3 text-emerald-700">3.8x</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-3">Creator Bootcamp</td>
+                    <td class="px-2 py-3">$199</td>
+                    <td class="px-2 py-3">$19,280</td>
+                    <td class="px-2 py-3">402</td>
+                    <td class="px-2 py-3 text-emerald-700">3.4x</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-3">Growth Masterclass</td>
+                    <td class="px-2 py-3">$159</td>
+                    <td class="px-2 py-3">$15,040</td>
+                    <td class="px-2 py-3">344</td>
+                    <td class="px-2 py-3 text-amber-700">2.8x</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-3">Mentorship Plan</td>
+                    <td class="px-2 py-3">$499</td>
+                    <td class="px-2 py-3">$13,420</td>
+                    <td class="px-2 py-3">121</td>
+                    <td class="px-2 py-3 text-rose-700">1.9x</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article id="tasks" aria-labelledby="tasks-heading" class="xl:col-span-4 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
+            <h2 id="tasks-heading" class="text-base font-semibold text-slate-800 sm:text-lg">Alerts</h2>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="rounded-md border border-rose-200 bg-rose-50 p-3">
+                <p class="font-medium text-rose-800">Sharp drop in conversion</p>
+                <p class="mt-1 text-rose-700">Instagram funnel dropped from 5.1% to 2.9%</p>
+              </li>
+              <li class="rounded-md border border-emerald-200 bg-emerald-50 p-3">
+                <p class="font-medium text-emerald-800">Conversion spike detected</p>
+                <p class="mt-1 text-emerald-700">TikTok campaign CTR increased 38% day over day</p>
+              </li>
+              <li class="rounded-md border border-amber-200 bg-amber-50 p-3">
+                <p class="font-medium text-amber-800">Performance anomaly</p>
+                <p class="mt-1 text-amber-700">Mentorship Plan spend rose 22% with flat conversions</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="xl:col-span-6 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
+            <div class="mb-3 flex items-center justify-between">
+              <h2 class="text-base font-semibold text-slate-800 sm:text-lg">Platforms Table</h2>
+              <span class="text-xs text-slate-500">Filter: Last 30 days</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <caption class="sr-only">Platform reach, engagement and conversion metrics</caption>
+                <thead class="border-b border-slate-200 text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-2 py-3 font-medium">Platform</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Reach</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Engagement</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Conversions</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Best Metric</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-slate-700">
+                  <tr><td class="px-2 py-3">TikTok</td><td class="px-2 py-3">920K</td><td class="px-2 py-3">9.1%</td><td class="px-2 py-3">1,108</td><td class="px-2 py-3">CTR</td></tr>
+                  <tr><td class="px-2 py-3">Instagram</td><td class="px-2 py-3">780K</td><td class="px-2 py-3">8.4%</td><td class="px-2 py-3">987</td><td class="px-2 py-3">Engagement</td></tr>
+                  <tr><td class="px-2 py-3">YouTube</td><td class="px-2 py-3">440K</td><td class="px-2 py-3">6.3%</td><td class="px-2 py-3">624</td><td class="px-2 py-3">Completion</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="xl:col-span-6 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
+            <div class="mb-3 flex items-center justify-between">
+              <h2 class="text-base font-semibold text-slate-800 sm:text-lg">Campaigns Table</h2>
+              <span class="text-xs text-slate-500">Filter: Q2 campaigns</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <caption class="sr-only">Campaign results and performance overview</caption>
+                <thead class="border-b border-slate-200 text-slate-500">
+                  <tr>
+                    <th scope="col" class="px-2 py-3 font-medium">Dates</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Product</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Results</th>
+                    <th scope="col" class="px-2 py-3 font-medium">Performance</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-slate-700">
+                  <tr><td class="px-2 py-3">Apr 1 to Apr 10</td><td class="px-2 py-3">Affiliate Pro Kit</td><td class="px-2 py-3">$48K, 611 leads</td><td class="px-2 py-3 text-emerald-700">Excellent</td></tr>
+                  <tr><td class="px-2 py-3">Apr 11 to Apr 18</td><td class="px-2 py-3">Creator Bootcamp</td><td class="px-2 py-3">$32K, 442 leads</td><td class="px-2 py-3 text-emerald-700">Strong</td></tr>
+                  <tr><td class="px-2 py-3">Apr 19 to Apr 26</td><td class="px-2 py-3">Mentorship Plan</td><td class="px-2 py-3">$17K, 153 leads</td><td class="px-2 py-3 text-amber-700">Needs tuning</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="xl:col-span-12 rounded-lg border border-slate-200 bg-white p-4 sm:p-5">
+            <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-base font-semibold text-slate-800 sm:text-lg">Filtered Lists</h2>
+              <div class="flex flex-wrap gap-2 text-xs font-medium">
+                <button type="button" class="rounded-full border border-slate-300 px-3 py-1 text-slate-700">Top products</button>
+                <button type="button" class="rounded-full border border-slate-300 px-3 py-1 text-slate-700">Top platforms</button>
+                <button type="button" class="rounded-full border border-slate-300 px-3 py-1 text-slate-700">Top campaigns</button>
+                <button type="button" class="rounded-full border border-slate-300 px-3 py-1 text-slate-700">Improvement opportunities</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4 text-sm">
+              <section class="rounded-md border border-slate-200 p-3">
+                <h3 class="font-medium text-slate-800">Top Products</h3>
+                <ol class="mt-2 space-y-1 text-slate-600">
+                  <li>1. Affiliate Pro Kit</li>
+                  <li>2. Creator Bootcamp</li>
+                  <li>3. Growth Masterclass</li>
+                </ol>
+              </section>
+              <section class="rounded-md border border-slate-200 p-3">
+                <h3 class="font-medium text-slate-800">Top Platforms</h3>
+                <ol class="mt-2 space-y-1 text-slate-600">
+                  <li>1. TikTok</li>
+                  <li>2. Instagram</li>
+                  <li>3. YouTube</li>
+                </ol>
+              </section>
+              <section class="rounded-md border border-slate-200 p-3">
+                <h3 class="font-medium text-slate-800">Top Campaigns</h3>
+                <ol class="mt-2 space-y-1 text-slate-600">
+                  <li>1. Spring Creator Push</li>
+                  <li>2. Affiliate Acceleration</li>
+                  <li>3. Subscription Reset</li>
+                </ol>
+              </section>
+              <section class="rounded-md border border-slate-200 p-3">
+                <h3 class="font-medium text-slate-800">Improvement Opportunities</h3>
+                <ul class="mt-2 space-y-1 text-slate-600">
+                  <li>Improve IG lead quality</li>
+                  <li>Reduce mentorship CAC</li>
+                  <li>Boost YouTube hook rate</li>
+                </ul>
+              </section>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
